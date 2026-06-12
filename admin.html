@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin panel | Mağazam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="header__top">
+            <div class="logo">
+                <a href="index.html"><h1>🛍️ Mağazam</h1></a>
+            </div>
+            <div class="header__actions">
+                <a href="index.html" class="admin-link"><i class="fas fa-home"></i> Ana səhifə</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="admin-main">
+    <div class="container">
+        <!-- Login Bölməsi -->
+        <div id="loginSection" class="admin-login">
+            <div class="admin-login__card">
+                <i class="fas fa-user-shield"></i>
+                <h2>Admin girişi</h2>
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="adminUsername" placeholder="İstifadəçi adı">
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="adminPassword" placeholder="Şifrə">
+                </div>
+                <button id="loginBtn" class="btn-login">Daxil ol</button>
+                <p id="loginError" class="error-message"></p>
+            </div>
+        </div>
+
+        <!-- Admin Panel Bölməsi -->
+        <div id="adminPanel" class="admin-panel" style="display:none;">
+            <div class="admin-panel__header">
+                <h2><i class="fas fa-tachometer-alt"></i> Admin Panel</h2>
+                <button id="logoutBtn" class="btn-logout"><i class="fas fa-sign-out-alt"></i> Çıxış</button>
+            </div>
+
+            <div class="admin-card">
+                <h3><i class="fas fa-plus-circle"></i> Yeni məhsul əlavə et</h3>
+                <div class="form-group">
+                    <label>Məhsul adı</label>
+                    <input type="text" id="newName" placeholder="Məs: iPhone 15 Pro">
+                </div>
+                <div class="form-group">
+                    <label>Qiymət (AZN)</label>
+                    <input type="number" id="newPrice" placeholder="Məs: 1299">
+                </div>
+                <div class="form-group">
+                    <label>Şəkil URL</label>
+                    <input type="text" id="newImage" placeholder="https://... və ya images/product.jpg">
+                </div>
+                <button id="addProductBtn" class="btn-add">Məhsul əlavə et</button>
+            </div>
+
+            <div class="admin-card">
+                <h3><i class="fas fa-list"></i> Mövcud məhsullar</h3>
+                <div id="adminProductList" class="product-list-admin"></div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

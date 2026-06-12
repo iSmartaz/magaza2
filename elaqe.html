@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Əlaqə | Mağazam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="header__top">
+            <div class="logo"><a href="index.html"><h1>🛍️ Mağazam</h1></a></div>
+            <div class="header__search"><div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchInput" placeholder="Axtarış..."></div></div>
+            <div class="header__actions"><button class="cart-btn" id="cartBtn"><i class="fas fa-shopping-cart"></i><span id="cartCount">0</span></button><a href="admin.html" class="admin-link"><i class="fas fa-user-shield"></i></a></div>
+        </div>
+        <nav class="header__nav"><ul><li><a href="index.html">Ana səhifə</a></li><li><a href="mehsullar.html">Məhsullar</a></li><li><a href="haqqimda.html">Haqqımızda</a></li><li><a href="elaqe.html" class="active">Əlaqə</a></li><li><a href="admin.html">Admin</a></li></ul></nav>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div class="contact-section">
+            <h2>Bizimlə əlaqə</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div><i class="fas fa-map-marker-alt"></i><h4>Ünvan</h4><p>Bakı, Nizami küç. 15</p></div>
+                    <div><i class="fas fa-phone"></i><h4>Telefon</h4><p>*6060</p><p>+994 12 345 67 89</p></div>
+                    <div><i class="fas fa-envelope"></i><h4>E-poçt</h4><p>info@magazam.az</p></div>
+                    <div><i class="fas fa-clock"></i><h4>İş saatları</h4><p>B.e – Şən: 09:00 - 20:00</p></div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <input type="text" placeholder="Adınız" id="userName" required>
+                        <input type="email" placeholder="E-poçt" id="userEmail" required>
+                        <input type="text" placeholder="Mövzu" id="userSubject">
+                        <textarea placeholder="Mesajınız" id="userMessage" rows="5" required></textarea>
+                        <button type="submit"><i class="fas fa-paper-plane"></i> Göndər</button>
+                        <p id="formStatus"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<div id="cartModal" class="cart-modal"><div class="cart-modal__content"><div class="cart-modal__header"><h3>Səbətim</h3><button class="cart-modal__close">&times;</button></div><div id="cart-items"></div><div class="cart-modal__footer"><div class="cart-total">Cəmi: <span id="cartTotal">0</span> AZN</div><button id="clearCartBtn" class="btn-clear">Təmizlə</button><button id="checkoutBtn" class="btn-checkout">Sifariş et</button></div></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>

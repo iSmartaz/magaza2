@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Mağazam | Ən keyfiyyətli məhsullar</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<!-- Header (kontakt.az kimi) -->
+<header class="header">
+    <div class="container">
+        <div class="header__top">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>🛍️ Mağazam</h1>
+                </a>
+            </div>
+            <div class="header__search">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Axtarış...">
+                </div>
+            </div>
+            <div class="header__actions">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cartCount">0</span>
+                </button>
+                <a href="admin.html" class="admin-link">
+                    <i class="fas fa-user-shield"></i>
+                </a>
+            </div>
+        </div>
+        <nav class="header__nav">
+            <ul>
+                <li><a href="index.html" class="active">Ana səhifə</a></li>
+                <li><a href="mehsullar.html">Məhsullar</a></li>
+                <li><a href="haqqimda.html">Haqqımızda</a></li>
+                <li><a href="elaqe.html">Əlaqə</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Slider (kontakt.az kimi) -->
+    <section class="hero-slider">
+        <div class="swiper-container hero-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="hero-content">
+                            <h2>Bahar endirimləri</h2>
+                            <p>50%-dən başlayan endirimlər</p>
+                            <a href="mehsullar.html" class="btn-primary">Alış-verişə başla</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="hero-content">
+                            <h2>Yeni kolleksiya</h2>
+                            <p>2026 ilin trend məhsulları</p>
+                            <a href="mehsullar.html" class="btn-primary">Kəşf et</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="hero-content">
+                            <h2>Pulsuz çatdırılma</h2>
+                            <p>49.99 AZN və üzəri sifarişlərdə</p>
+                            <a href="mehsullar.html" class="btn-primary">Ətraflı</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Kateqoriyalar (kontakt.az kimi) -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Kateqoriyalar</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Smartfonlar</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Notbuklar</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-tv"></i>
+                    <h3>Televizorlar</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Geyim</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Robot tozsoranlar</h3>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-headphones"></i>
+                    <h3>Qulaqlıqlar</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Həftənin təklifləri (kontakt.az kimi) -->
+    <section class="weekly-deals">
+        <div class="container">
+            <div class="deals-header">
+                <h2 class="section-title">Həftənin təklifləri</h2>
+                <div class="deals-timer" id="dealsTimer">
+                    <div class="timer-block"><span id="days">00</span><span>gün</span></div>
+                    <div class="timer-block"><span id="hours">00</span><span>saat</span></div>
+                    <div class="timer-block"><span id="minutes">00</span><span>dəq</span></div>
+                    <div class="timer-block"><span id="seconds">00</span><span>san</span></div>
+                </div>
+            </div>
+            <div id="featured-products" class="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- Xüsusiyyətlər (kontakt.az kimi) -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature">
+                    <i class="fas fa-truck-fast"></i>
+                    <h3>Sürətli çatdırılma</h3>
+                    <p>2-3 iş günü ərzində</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Hissə-hissə ödəniş</h3>
+                    <p>0% komissiya</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Rəsmi zəmanət</h3>
+                    <p>1 il texniki dəstək</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-headset"></i>
+                    <h3>7/24 dəstək</h3>
+                    <p>Müştəri xidməti</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer (kontakt.az kimi) -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer__content">
+            <div class="footer__section">
+                <h3>🛍️ Mağazam</h3>
+                <p>Keyfiyyətli məhsullar, ən sərfəli qiymətlərlə.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer__section">
+                <h4>Müştəriyə dəstək</h4>
+                <ul>
+                    <li><a href="#">Çatdırılma və ödəmə</a></li>
+                    <li><a href="#">Geri qaytarma</a></li>
+                    <li><a href="#">Zəmanətlər</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer__section">
+                <h4>Əlaqə</h4>
+                <ul>
+                    <li><i class="fas fa-phone"></i> *6060</li>
+                    <li><i class="fas fa-envelope"></i> info@magazam.az</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Bakı, Azərbaycan</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>© 2026 Mağazam. Bütün hüquqlar qorunur.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Səbət Modalı -->
+<div id="cartModal" class="cart-modal">
+    <div class="cart-modal__content">
+        <div class="cart-modal__header">
+            <h3>Səbətim</h3>
+            <button class="cart-modal__close">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-modal__items"></div>
+        <div class="cart-modal__footer">
+            <div class="cart-total">Cəmi: <span id="cartTotal">0</span> AZN</div>
+            <button id="clearCartBtn" class="btn-clear">Təmizlə</button>
+            <button id="checkoutBtn" class="btn-checkout">Sifariş et</button>
+        </div>
+    </div>
+</div>
+
+<!-- Swiper.js CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
